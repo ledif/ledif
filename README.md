@@ -8,4 +8,4 @@ Personal interests:
 - KDE and Qt
 
 Professional interests:
-- C++, GPU libraries, high-performance computing, parallel runtimes
+- C++, GPU libraries, compilers, parallel runtimes, high-performance computing
